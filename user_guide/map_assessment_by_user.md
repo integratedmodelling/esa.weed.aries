@@ -122,7 +122,7 @@ The **Validation** tab allows you to generate a confusion matrix using the avail
    | --- | --- |
    | **Ecosystem Model** | `RuleBased` or `Machine Learning`. Select the model corresponding to the map you wish to evaluate. |
    | **Typology** | `GET` (IUCN Global Ecosystem Typology; use outside the EU) or `EUNIS` (EU only). Match the map typology. |
-   | **Validation Method** | `Onsite` or `Offsite`. **To be confirmed:** definitions and guidance for choosing between the two methods. |
+   | **Validation Method** | `Onsite` or `Offsite`. Onsite takes advantage of reference data which overlaps with the map. Offsite is useful when there is none or little overlapping reference data. |
 
 3. Check the selected map footprints and the number of TIF files selected. The screenshot below shows an example in which ten TIF files are selected. Verify that the selected maps correspond to the intended assessment.
 
